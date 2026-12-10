@@ -96,7 +96,7 @@
     "pluginIcon": "",
     "pluginVT": "",
     "pluginHash": "81b8fb8150da08c5fc2b65bd6dcb265bc1b00319d92c91dfcd337004fcd9324e",
-    "pluginStars": "0"
+    "pluginStars": "1"
   },
   {
     "pluginName": "EDMC-BioScan",
@@ -392,7 +392,7 @@
     "pluginLicense": "MIT",
     "pluginHash": "10eed5d46cfb24a1206730c3a11887fe4f21d30059a3eb9db3d5072daaba10ef",
     "pluginZip": "https://github.com/Neurosis404/EDMC-ServerStatus/releases/download/0.1.1/EDMC_ServerStatus-0.1.1.zip",
-    "pluginStars": "3"
+    "pluginStars": "4"
   },
   {
     "pluginName": "EDMC-SpanshTools",
@@ -443,7 +443,7 @@
     "pluginIcon": "",
     "pluginVT": "",
     "pluginHash": "sha256:336325e49977b29220a3d8180d1f8f41232aecd28587f84a3104be2be0d31754",
-    "pluginStars": "0"
+    "pluginStars": "1"
   },
   {
     "pluginName": "EDMCHotkeys",
@@ -687,7 +687,7 @@
     "pluginIcon": "",
     "pluginVT": "",
     "pluginHash": "7d2051bd7f64cb62d7f50bb9d2f18e6f8f1669fca3664aca34386dd2be61861b",
-    "pluginStars": "51"
+    "pluginStars": "52"
   },
   {
     "pluginName": "RhinoSpotter",
